@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Tailwind Layout</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+    <!-- objective section -->
+    <div class="p-6 lg:p-10">
+        <h1 class="text-lg lg:text-2xl leading-relaxed">
+            <span class="bg-black text-white p-3 rounded-lg inline-block mb-2">
+                Lab 1 Objective:
+            </span>
+            <br class="lg:hidden">
+            <span class="block lg:inline mt-2 lg:mt-0 lg:ml-3">
+                Develop a responsive webpage layout using Tailwind CSS.
+                Include a header, navigation bar, main content area.
+            </span>
+        </h1>
+        <h2 class="text-xl font-semibold mt-8 mb-4">Answer:</h2>
+    </div>
+
+    <!-- header and nav -->
+    <div class="mx-5 mb-8">
+        <div class="bg-gradient-to-r from-yellow-100 to-yellow-200 rounded-lg shadow-sm">
+            <div class="flex flex-col lg:flex-row lg:justify-between lg:items-center p-6">
+                <header class="mb-4 lg:mb-0">
+                    <h1
+                        class="text-2xl font-bold hover:text-white hover:bg-black transition-all duration-200 p-3 rounded-lg cursor-pointer inline-block">
+                        Header & NavBar
+                    </h1>
+                </header>
+
+                <!-- navigation -->
+                <nav class="lg:ml-4">
+                    <ul class="flex flex-wrap items-center justify-center lg:justify-end gap-6 p-2">
+                        <li><a href=""
+                                class="text-gray-700 hover:text-blue-600 hover:underline transition-colors duration-200 font-medium">Home</a>
+                        </li>
+                        <li><a href=""
+                                class="text-gray-700 hover:text-blue-600 hover:underline transition-colors duration-200 font-medium">About</a>
+                        </li>
+                        <li><a href=""
+                                class="text-gray-700 hover:text-blue-600 hover:underline transition-colors duration-200 font-medium">Contact
+                                Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <!-- main content -->
+    <main class="mx-5 mb-10">
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+
+                <!-- Text Content -->
+                <div class="p-8 flex items-center">
+                    <div class="w-full">
+                        <h2 class="text-3xl lg:text-4xl font-bold text-gray-800 mb-4">
+                            Being Responsive.
+                        </h2>
+                        <p class="text-gray-600 leading-relaxed mb-6">
+                            This layout automatically adapts to different screen sizes using Tailwind CSS responsive
+                            utilities.
+                            The design scales from mobile-first to larger displays seamlessly.
+                        </p>
+                        <button
+                            class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="relative">
+            <img src="https://media.licdn.com/dms/image/v2/D4E12AQHSeWhF6YZNfw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1670600513525?e=2147483647&v=beta&t=PG2oJZ6nFEgx9pjgbNvqVFEqWeg7zvkRAhTukfZtXS8"
+                alt="Responsive design illustration" class="w-full h-64 lg:h-full object-cover">
+        </div>
+    </main>
+
+</body>
+
+</html>
